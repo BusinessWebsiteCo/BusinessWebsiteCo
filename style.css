@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Business Websites | Elite Web Design</title>
+
+  <style>
+    :root {
+      --black: #0a0a0a;
+      --gold: #c8a24a;
+      --soft-gold: #e6d29f;
+      --white: #ffffff;
+      --gray: #a1a1aa;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.7;
+    }
+
+    section {
+      padding: 120px 20px;
+    }
+
+    .container {
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 3.8rem;
+      font-weight: 600;
+      letter-spacing: -1px;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      font-size: 2.6rem;
+      font-weight: 500;
+      margin-bottom: 25px;
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: var(--soft-gold);
+    }
+
+    p {
+      color: var(--gray);
+      font-size: 1.05rem;
+    }
+
+    /* HERO */
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(circle at top, #1a1a1a, #000);
+    }
+
+    .hero span {
+      color: var(--gold);
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 30px 0 45px;
+      font-size: 1.1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 16px 40px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 500;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: var(--gold);
+      color: black;
+    }
+
+    /* DIVIDER */
+    .divider {
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--gold), transparent);
+      margin: 80px 0;
+    }
+
+    /* GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 50px;
+    }
+
+    /* CARDS */
+    .card {
+      border-left: 2px solid var(--gold);
+      padding-left: 25px;
+    }
+
+    /* SPLIT */
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .split {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 2.6rem;
+      }
+    }
+
+    /* CTA */
+    .cta {
+      text-align: center;
+      border: 1px solid var(--gold);
+      padding: 100px 40px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 60px 20px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header>
+  <div class="container hero">
+    <span>Elite Web Design</span>
+    <h1>Websites That Signal Power,<br>Credibility & Status</h1>
+    <p>
+      Business Websites creates refined, high-impact websites for businesses
+      that want to look established, dominant, and impossible to ignore.
+      Based in Lexington.
+    </p>
+    <a href="https://instagram.com/apexwebsiteco" target="_blank" class="btn">
+      Request a Website
+    </a>
+  </div>
+</header>
+
+<!-- POSITIONING -->
+<section>
+  <div class="container split">
+    <div>
+      <h2>This Is Not a “Website”</h2>
+      <p>
+        A serious business doesn’t need decoration — it needs authority.
+        Your website should instantly communicate trust, confidence,
+        and control.
+      </p>
+      <p style="margin-top:20px;">
+        Every project is built with intention, restraint, and clarity.
+        Nothing extra. Nothing accidental.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>What Sets This Apart</h3>
+      <p>• Luxury-level structure & spacing</p>
+      <p>• Messaging that positions you above competitors</p>
+      <p>• Designed to feel expensive, not trendy</p>
+      <p>• Built for businesses that care about image</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SERVICES -->
+<section>
+  <div class="container">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Signature Website Design</h3>
+        <p>
+          Fully custom, high-end websites designed to elevate perception
+          and reinforce trust.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Strategic Positioning</h3>
+        <p>
+          Messaging and layout crafted to make your business feel
+          established and premium.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Refined Execution</h3>
+        <p>
+          Clean, controlled visuals built for longevity — not trends.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PROCESS -->
+<section>
+  <div class="container">
+    <h2>Process</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>01 — Discovery</h3>
+        <p>Understanding your market, goals, and positioning.</p>
+      </div>
+
+      <div class="card">
+        <h3>02 — Design & Build</h3>
+        <p>Designing with precision, restraint, and clarity.</p>
+      </div>
+
+      <div class="card">
+        <h3>03 — Launch</h3>
+        <p>Final polish, deployment, and handoff.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+  <div class="container">
+    <div class="cta">
+      <h2>Work With Business Websites</h2>
+      <p style="margin:30px auto 50px; max-width:600px;">
+        This is for businesses that understand the value of perception,
+        credibility, and first impressions.
+      </p>
+      <a href="https://instagram.com/apexwebsiteco" target="_blank" class="btn">
+        Send a DM on Instagram
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Business Websites • Lexington
+</footer>
+
+</body>
+</html>
